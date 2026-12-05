@@ -97,3 +97,5 @@ If you use this implementation in your research, please cite the original paper:
 ```
 Abedpour, K., Hosseini Shirvani, M., & Abedpour, E. (2023). A genetic-based clustering algorithm for efficient resource allocating of IoT applications in layered fog heterogeneous platforms. Cluster Computing.
 ```
+
+LAST CHANGED: Sat Dec 5 02:26:23 PM +0330 2026
